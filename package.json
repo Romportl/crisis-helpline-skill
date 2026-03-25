@@ -1,0 +1,20 @@
+{
+  "name": "crisis-helplines",
+  "version": "1.0.0",
+  "description": "OpenClaw skill: Global database of mental health and crisis intervention helplines",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "openclaw",
+    "openclaw-skill",
+    "mental-health",
+    "crisis",
+    "helplines",
+    "suicide-prevention"
+  ],
+  "author": "Jan (Elin.ai)",
+  "license": "MIT",
+  "dependencies": {
+    "fuse.js": "^7.0.0"
+  }
+}
